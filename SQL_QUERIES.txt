@@ -1,0 +1,17 @@
+1.CREATE TABLE dbo.tcs_stock_data (Date DATE, Close FLOAT, High FLOAT, Low FLOAT, Open FLOAT, Volume INT);
+
+2. SELECT TOP 10 * FROM dbo.tcs_stock_data;
+
+3. SELECT AVG(Close) AS Avg_Close_Price FROM dbo.tcs_stock_data;
+
+4. SELECT SUM(Volume) AS Total_Volume FROM dbo.tcs_stock_data;
+
+5.  SELECT MIN([Close]) AS Min_Close, MAX([Close]) AS Max_Close FROM dbo.TCS_Stock;
+
+6. SELECT SUM(Volume) AS Total_Volume FROM dbo.tcs_stock_data;
+
+7. SELECT Date, Close, AVG(Close) OVER ( ORDER BY Date ROWS BETWEEN 6 PRECEDING AND CURRENT ROW) AS Moving_Avg_7_Days FROM dbo.tcs_stock_data;
+
+8. SELECT COUNT(*) FROM dbo.tcs_stock_data;
+
+
